@@ -1,0 +1,35 @@
+Shviraya Exports Pvt Ltd — Image Sources & Credits
+=====================================================
+
+All images are stored locally in assets/images/ for offline and cross-host reliability.
+
+1. pooja-articles.jpg
+   Source: Openverse / Flickr ("Diwali Diya - Small Bowl-like Lamps Made of Mud")
+   License: CC0 1.0 Public Domain Dedication
+
+2. copper-bottles.jpg
+   Source: Unsplash (https://unsplash.com/photos/copper-mug-with-limes-1671536055547-99f21db6e297)
+   License: Unsplash License (free for commercial use)
+
+3. fresh-vegetables.jpg
+   Source: Wikimedia Commons ("Vibrant ripe tomatoes and fresh carrots piled in market baskets")
+   License: CC BY-SA 4.0
+
+4. indian-handicrafts.jpg
+   Source: Wikimedia Commons ("Blue Pottery, Jaipur School of Art.jpg")
+   License: CC BY-SA 4.0
+
+5. tumblers-drinkware.jpg
+   Source: Pexels (https://www.pexels.com/photo/thermos-travel-mug-with-lights-on-it-17712833/)
+   License: Pexels License (free for commercial use)
+
+6. electronics-gadgets.jpg
+   Source: Unsplash (https://unsplash.com/photos/black-wireless-headphones-on-yellow-1505740420928-5e560c06d30e)
+   License: Unsplash License (free for commercial use)
+
+7. warehouse-packing.jpg
+   Source: Openverse / Flickr / Wikimedia Commons ("Pasha Hawaii, Maersk, and Horizon Lines Shipping Containers")
+   License: CC BY 2.0
+
+8. hero-shipping-port.jpg, indian-spices.jpg, rice-and-millets.jpg, homecare-products.jpg, stationery-supplies.jpg, and assets/logo.png
+   Source: Generated specifically for Shviraya Exports Pvt Ltd (royalty-free brand & product visuals).

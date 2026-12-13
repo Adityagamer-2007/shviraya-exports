@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Gallery | Shviraya Exports Pvt Ltd — Filterable Import &amp; Export Catalogue</title>
+  <meta name="description" content="Browse the filterable import and export product gallery of Shviraya Exports Pvt Ltd: Pooja Articles, Spices, Rice &amp; Millets, Vegetables, Handicrafts, Homecare, Copper Bottles, Stationery, Tumblers, and Electronics.">
+  <meta property="og:title" content="Product Gallery — Shviraya Exports Pvt Ltd">
+  <meta property="og:description" content="Filter across Import, Export, Pooja, Spices, Grains, and Handicrafts lines.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-link" aria-label="Shviraya Exports Pvt Ltd Home">
+        <img src="assets/logo.png" alt="Shviraya Exports Pvt Ltd logo" class="brand-logo" width="52" height="52">
+        <div class="brand-text">
+          <span class="brand-name">Shviraya Exports</span>
+          <span class="brand-sub">Import &bull; Export &bull; Pooja Items</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="import.html" class="nav-link">Import</a>
+        <a href="export.html" class="nav-link">Export</a>
+        <a href="products.html" class="nav-link active" aria-current="page">Products</a>
+        <a href="process.html" class="nav-link">Process</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html#quote-form" class="btn btn-primary btn-sm btn-quote-desktop">Get a Quote</a>
+        <button type="button" id="nav-toggle" class="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Home <span>&rarr;</span></a></li>
+        <li><a href="about.html" class="mobile-nav-link">About Us <span>&rarr;</span></a></li>
+        <li><a href="import.html" class="mobile-nav-link">Import from China <span>&rarr;</span></a></li>
+        <li><a href="export.html" class="mobile-nav-link">Export from India <span>&rarr;</span></a></li>
+        <li><a href="products.html" class="mobile-nav-link active" aria-current="page">Product Gallery <span>&rarr;</span></a></li>
+        <li><a href="process.html" class="mobile-nav-link">Trade Process &amp; FAQ <span>&rarr;</span></a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact <span>&rarr;</span></a></li>
+      </ul>
+    </nav>
+    <div>
+      <a href="contact.html#quote-form" class="btn btn-primary" style="width:100%;">Request a Trade Quote</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span aria-current="page">Product Gallery</span>
+        </nav>
+        <h1>Curated <em class="accent-italic">Product Catalogue</em></h1>
+        <p class="lead">Filter across our Indian export lines and China import divisions. Quotations are tailored to order volume, packaging format, and destination port.</p>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="container">
+        <!-- Filter Chips -->
+        <div id="product-filter-bar" class="filter-bar" role="group" aria-label="Filter product categories">
+          <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-chip" data-filter="import" aria-pressed="false">Import</button>
+          <button type="button" class="filter-chip" data-filter="export" aria-pressed="false">Export</button>
+          <button type="button" class="filter-chip" data-filter="pooja" aria-pressed="false">Pooja</button>
+          <button type="button" class="filter-chip" data-filter="spices" aria-pressed="false">Spices</button>
+          <button type="button" class="filter-chip" data-filter="grains" aria-pressed="false">Grains</button>
+          <button type="button" class="filter-chip" data-filter="handicrafts" aria-pressed="false">Handicrafts</button>
+        </div>
+        <p id="filter-status" class="filter-status" aria-live="polite">Showing 12 product lines in All Categories</p>
+
+        <!-- Product Grid (No fake prices) -->
+        <div id="product-gallery-grid" class="grid-3">
+          <article class="card-3d product-item" data-tilt data-categories="export pooja">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Pooja</span>
+              <img src="assets/images/pooja-articles.jpg" alt="Traditional glowing diyas and brass pooja essentials" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Brass &amp; Clay Diyas</h3>
+              <p>Traditional akhand diyas, panchaarti lamps, and festive terracotta oil lamps crafted for temple and household worship.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Pooja%20Articles&amp;product=Brass%20and%20Clay%20Diyas#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export pooja">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Pooja</span>
+              <img src="assets/images/pooja-articles.jpg" alt="Pooja thali sets, incense sticks, camphor, and ritual accessories" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Pooja Thalis, Incense &amp; Samagri</h3>
+              <p>Complete ceremonial kits featuring engraved thalis, bells, sandalwood agarbatti, dhoop cones, and pure camphor.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Pooja%20Articles&amp;product=Pooja%20Thalis%20and%20Incense#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export spices">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Spices</span>
+              <img src="assets/images/indian-spices.jpg" alt="Whole Indian spices including cardamom, star anise, cloves, and cinnamon" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Whole Aromatic Spices</h3>
+              <p>Bold green cardamom, Ceylon cinnamon quills, cloves, black pepper, cumin, and star anise graded for export purity.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Spices&amp;product=Whole%20Indian%20Spices#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export spices">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Spices</span>
+              <img src="assets/images/indian-spices.jpg" alt="Golden turmeric powder, chili powder, and Indian spice blends" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Ground Turmeric &amp; Chili Blends</h3>
+              <p>High-curcumin turmeric powder, vibrant Kashmiri chili, and custom culinary blends sealed in aroma-lock pouches.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Spices&amp;product=Ground%20Spices%20and%20Turmeric#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export grains">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Grains</span>
+              <img src="assets/images/rice-and-millets.jpg" alt="Aged long-grain Indian Basmati rice in burlap sacks" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Aged 1121 Basmati Rice</h3>
+              <p>Slender, aromatic extra-long grain Steam, Sella, and Golden Sella Basmati rice polished and sortexed for retail or bulk.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Rice%20%26%20Millets&amp;product=Aged%20Basmati%20Rice#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export grains">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Grains</span>
+              <img src="assets/images/rice-and-millets.jpg" alt="Foxtail, pearl, and finger millets harvested in India" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Indian Nutri-Millets</h3>
+              <p>Machine-cleaned foxtail millet, pearl millet (bajra), finger millet (ragi), and jowar packed in food-safe export sacks.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Rice%20%26%20Millets&amp;product=Indian%20Millets#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Produce</span>
+              <img src="assets/images/fresh-vegetables.jpg" alt="Farm-fresh Indian export vegetables" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Fresh Farm Vegetables</h3>
+              <p>Sorted red onions, okra, green chilies, ginger, and seasonal produce packed in ventilated cartons for air or reefer dispatch.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Fresh%20Vegetables&amp;product=Fresh%20Vegetables#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export handicrafts">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Handicrafts</span>
+              <img src="assets/images/indian-handicrafts.jpg" alt="Artisanal Indian brass and carved wooden handicrafts" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Artisanal Indian Handicrafts</h3>
+              <p>Handcrafted brass sculptures, carved wooden decor, terracotta accents, and artisan giftware sourced from heritage craft clusters.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Handicrafts&amp;product=Indian%20Handicrafts#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export handicrafts">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Wellness</span>
+              <img src="assets/images/copper-bottles.jpg" alt="Pure hammered copper hydration bottles and tumblers" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Pure Copper Bottles &amp; Vessels</h3>
+              <p>Ayurvedic-inspired hammered and smooth pure copper hydration bottles with leak-proof caps and retail gift boxing.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Copper%20Bottles&amp;product=Copper%20Bottles#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="export">
+            <div class="card-media">
+              <span class="badge-green card-badge-overlay">Export &bull; Homecare</span>
+              <img src="assets/images/homecare-products.jpg" alt="Botanical homecare liquids, bamboo brushes, and cleaning cloths" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Homecare &amp; Utility Essentials</h3>
+              <p>Plant-derived floor and surface cleaners, bamboo scrub brushes, and durable household care lines with private-label options.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Export%20-%20Homecare&amp;product=Homecare%20Products#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="import">
+            <div class="card-media">
+              <span class="badge-gold card-badge-overlay">Import &bull; Stationery</span>
+              <img src="assets/images/stationery-supplies.jpg" alt="Modern notebooks, pens, and desk stationery from China" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Corporate &amp; School Stationery</h3>
+              <p>Leatherette notebooks, fine-tip gel pens, sticky note cubes, and desk organizers imported directly from audited factories.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Import%20-%20Stationery&amp;product=Stationery%20Supplies#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card-3d product-item" data-tilt data-categories="import">
+            <div class="card-media">
+              <span class="badge-gold card-badge-overlay">Import &bull; Drinkware &amp; Tech</span>
+              <img src="assets/images/tumblers-drinkware.jpg" alt="Vacuum insulated stainless steel tumblers and drinkware" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Tumblers, Drinkware &amp; Electronics</h3>
+              <p>Double-wall stainless steel tumblers paired with consumer electronics: earbuds, smartwatches, and fast USB-C power accessories.</p>
+              <div class="card-footer-action">
+                <a href="contact.html?interest=Import%20-%20Tumblers%20%26%20Drinkware&amp;product=Tumblers%20and%20Electronics#quote-form" class="btn btn-outline btn-sm">Request Specs</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/logo.png" alt="Shviraya Exports Pvt Ltd logo" width="56" height="56" loading="lazy">
+            <div>
+              <div class="footer-brand-title">Shviraya Exports Pvt Ltd</div>
+              <div style="font-size:0.78rem;color:rgba(255,251,242,0.7);">Import &bull; Export &bull; Pooja Items</div>
+            </div>
+          </div>
+          <p class="footer-tagline">&ldquo;Bringing Tradition to the World&rdquo;</p>
+          <p style="font-size:0.9rem;color:rgba(255,251,242,0.72);">New Delhi based international trading house delivering authentic Indian heritage goods, agricultural produce, and verified commercial imports.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Product Gallery</a></li>
+            <li><a href="process.html">Trade Process &amp; FAQ</a></li>
+            <li><a href="contact.html">Contact &amp; Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Trade Divisions</h3>
+          <ul class="footer-links">
+            <li><a href="export.html">Export From India</a></li>
+            <li><a href="export.html#pooja-articles">Pooja Articles</a></li>
+            <li><a href="export.html#spices">Indian Spices &amp; Grains</a></li>
+            <li><a href="export.html#copper-bottles">Handicrafts &amp; Copper</a></li>
+            <li><a href="import.html">Import From China</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact Desk</h3>
+          <ul class="footer-contact-list">
+            <li><strong>Address:</strong> L-2/B, Mohan Garden, Nawada, New Delhi - 110059, India</li>
+            <li><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/919999934141" target="_blank" rel="noopener noreferrer">+91 99999 34141</a></li>
+            <li><strong>Email:</strong> <a href="mailto:Shvirayaexports@gmail.com">Shvirayaexports@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Shviraya Exports Pvt Ltd. All rights reserved.</span>
+        <span>Website by <a href="contact.html" class="dev-credit-link">[DEVELOPER NAME]</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <button type="button" id="back-to-top" class="float-btn float-top" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+    <a href="https://wa.me/919999934141?text=Hello%20Shviraya%20Exports%2C%20I%20would%20like%20a%20product%20catalogue%20quote." target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" aria-label="Chat on WhatsApp with Shviraya Exports">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.08c-.25.7-1.44 1.34-2 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.58.35.08.13.08.75-.17 1.45z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
