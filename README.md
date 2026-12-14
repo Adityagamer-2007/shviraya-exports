@@ -58,7 +58,8 @@ A pure static HTML5, CSS3, and vanilla JavaScript multi-page website built with 
 
 ## 4. How to Change Contact Details
 
-- **WhatsApp Number & Phone:** Search across the `.html` files and `js/main.js` for `919999934141` and `+91 99999 34141`, and replace them with your new digits.
+- **Phone:** Update the `tel:` links and displayed `+91 99116 74741` number across the `.html` files.
+- **WhatsApp Number:** Search across the `.html` files and `js/main.js` for `919999934141` and `+91 99999 34141`, and replace them if the WhatsApp number changes.
 - **Email Address:** Search for `Shvirayaexports@gmail.com` across the `.html` files and `js/main.js`.
 - **Office Address & Map:** Update the address text in the footer and `contact.html`, and update the Google Maps embed query URL in `contact.html`.
 
