@@ -1300,6 +1300,21 @@ em.accent-italic,
   gap: 1rem;
 }
 
+.certificate-image-link {
+  display: block;
+}
+
+.certificate-image {
+  display: block;
+  width: 100%;
+  max-height: 34rem;
+  object-fit: contain;
+  object-position: top;
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-sm);
+  background: var(--ivory);
+}
+
 .quote-mark {
   font-family: var(--font-display);
   font-size: 3rem;
